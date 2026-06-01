@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/drunktolstoy/networksWorkshop/ex1/build",
+  "command": "/usr/bin/g++ -g -std=gnu++14 -o CMakeFiles/client.dir/client.cpp.o -c /home/drunktolstoy/networksWorkshop/ex1/client.cpp",
+  "file": "/home/drunktolstoy/networksWorkshop/ex1/client.cpp",
+  "output": "CMakeFiles/client.dir/client.cpp.o"
+},
+{
+  "directory": "/home/drunktolstoy/networksWorkshop/ex1/build",
+  "command": "/usr/bin/g++ -g -std=gnu++14 -o CMakeFiles/server.dir/server.cpp.o -c /home/drunktolstoy/networksWorkshop/ex1/server.cpp",
+  "file": "/home/drunktolstoy/networksWorkshop/ex1/server.cpp",
+  "output": "CMakeFiles/server.dir/server.cpp.o"
+}
+]

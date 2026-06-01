@@ -1,0 +1,4 @@
+/home/drunktolstoy/networksWorkshop/ex1/build/CMakeFiles/client.dir
+/home/drunktolstoy/networksWorkshop/ex1/build/CMakeFiles/server.dir
+/home/drunktolstoy/networksWorkshop/ex1/build/CMakeFiles/edit_cache.dir
+/home/drunktolstoy/networksWorkshop/ex1/build/CMakeFiles/rebuild_cache.dir
