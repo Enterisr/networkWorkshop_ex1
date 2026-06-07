@@ -20,7 +20,7 @@ int main(int argc, char* argv[]) {
     for (int size = 1; size <= 1024 * 1024; size *= 2) {
         // warmup of 50 cycles to trigger TCP Slow Start and warm up CPU cache/memory pages.
         for (int i = 0; i < WARM_UP_CYCLES; ++i) {
-            send(sock, buffer.data(), size, 0);
+            if (!send_all(sock, buffer, size)) return 1;
         }
         int X = calculate_X(size);
 

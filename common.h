@@ -4,12 +4,14 @@
 const int PORT = 8080;
 const int WARM_UP_CYCLES = 50;
 const int MB_IN_BYTES  =1024*1024;
-// calc X dynamically to always send 1MB, min 10 packest 
 inline int calculate_X(int size) {
     int X = MB_IN_BYTES / size;
-    return (X < 10) ? 10 : X;
+    
+    if (X < 10) return 10;   //at least 10 to allow for measurement
+    if (X > 4096) return 4096; //control for ultra small tiny packges that will mostly measure cpu speed
+    
+    return X;
 }
-
 // chcek everything was recvd
 inline bool recv_all(int socket, std::vector<char>& buffer, int size) {
     int bytes_received = 0;
